@@ -120,7 +120,7 @@ function WABar() {
     <motion.div initial={{ y: '100%' }} animate={{ y: visible ? 0 : '100%' }} transition={{ type: 'spring', stiffness: 300, damping: 30 }}
       className="fixed bottom-0 left-0 right-0 z-[399] flex items-center justify-between flex-wrap gap-2 px-[5vw] py-[10px] dark:bg-[#07070D]/92 bg-white/95 border-t border-[--border] backdrop-blur-[16px]">
       <p className="text-sm font-semibold text-[--text-mid] flex items-center gap-2"><MessageCircle size={16} className="text-[#34D177] flex-shrink-0" /> Chat with us for <strong className="text-[#34D177]">bulk orders & wholesale pricing</strong></p>
-      <a href="https://wa.me/919442775306" target="_blank" rel="noopener noreferrer">
+      <a href={`https://wa.me/${import.meta.env.VITE_CONTACT_PHONE}`} target="_blank" rel="noopener noreferrer">
         <button className="px-6 py-2.5 bg-[#22B95F] text-white text-[0.7rem] font-extrabold tracking-[0.14em] uppercase rounded-full hover:-translate-y-0.5 transition-transform">WhatsApp Now</button>
       </a>
       <button onClick={() => { setVisible(false); setDismissed(true) }} className="text-[--text-dim] text-xl leading-none hover:text-[--text] transition-colors" aria-label="Dismiss">✕</button>

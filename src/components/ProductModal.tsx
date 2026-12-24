@@ -31,7 +31,7 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
     const msg = encodeURIComponent(
       `Hi, I'm interested in ${p.name} (${p.pack_size}). Wholesale price ₹${p.wholesale}. Please send details.`
     )
-    window.open(`https://wa.me/919442775306?text=${msg}`, '_blank')
+    window.open(`https://wa.me/${import.meta.env.VITE_CONTACT_PHONE}?text=${msg}`, '_blank')
   }
 
   return (

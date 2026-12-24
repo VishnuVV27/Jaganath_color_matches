@@ -51,7 +51,7 @@ export function BulkCalculator() {
       `Hi, I'd like to place a bulk order:\n\nProduct: ${product.name}\nPack size: ${product.pack_size}\nQuantity: ${qty} boxes\nOrder type: ${orderType === 'wholesale' ? 'Wholesale' : 'Retail'}\nPrice/box: ₹${pricePerBox}\nEstimated total (incl. 12% GST): ₹${total.toLocaleString('en-IN', { maximumFractionDigits: 0 })}\n\nPlease confirm availability and dispatch timeline.`
     )
     toast('Opening WhatsApp...', 'success')
-    window.open(`https://wa.me/919442775306?text=${msg}`, '_blank')
+    window.open(`https://wa.me/${import.meta.env.VITE_CONTACT_PHONE}?text=${msg}`, '_blank')
   }
 
   const addResultToEnquiry = () => {

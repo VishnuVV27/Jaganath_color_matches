@@ -16,7 +16,7 @@ export function EnquiryCart() {
     const msg = encodeURIComponent(
       `Hi, I'd like to place a bulk enquiry:\n\n${lines.join('\n')}\n\nSubtotal: ₹${total.toLocaleString('en-IN')}\n+12% GST: ₹${gst.toLocaleString('en-IN', { maximumFractionDigits: 0 })}\nEstimated Total: ₹${(total + gst).toLocaleString('en-IN', { maximumFractionDigits: 0 })}\n\nPlease confirm availability and shipping timeline.`
     )
-    window.open(`https://wa.me/919442775306?text=${msg}`, '_blank')
+    window.open(`https://wa.me/${import.meta.env.VITE_CONTACT_PHONE}?text=${msg}`, '_blank')
     toast('Opening WhatsApp with your enquiry...', 'success')
     clearCart()
     setOpen(false)

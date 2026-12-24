@@ -110,7 +110,7 @@ export function Products() {
         <div className="mt-16 text-center">
           <p className="text-[--text-dim] text-sm mb-5">Looking for wholesale quantities or custom orders?</p>
           <a
-            href="https://wa.me/919442775306?text=Hi, I want to place a bulk order. Please send me the full catalogue."
+            href={`https://wa.me/${import.meta.env.VITE_CONTACT_PHONE}?text=Hi, I want to place a bulk order. Please send me the full catalogue.`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#22B95F] text-white font-bold text-sm tracking-[0.12em] uppercase

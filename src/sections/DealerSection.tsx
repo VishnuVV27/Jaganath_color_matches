@@ -79,7 +79,7 @@ export function DealerSection() {
     const { name, biz, phone, city, state, volume } = form
     const msg = encodeURIComponent(`Hi, I'd like to become a dealer:\n\nName: ${name}\nBusiness: ${biz}\nPhone: ${phone}\nCity: ${city}\nState: ${state}\nExpected Volume: ${volume} boxes/month`)
     toast('Opening WhatsApp with your application...', 'success')
-    window.open(`https://wa.me/919442775306?text=${msg}`, '_blank')
+    window.open(`https://wa.me/${import.meta.env.VITE_CONTACT_PHONE}?text=${msg}`, '_blank')
     setForm({ name: '', biz: '', phone: '', city: '', state: '', volume: '' })
     setTouched({})
     setErrors({})

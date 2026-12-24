@@ -92,7 +92,7 @@ export function Contact() {
     const { name, phone, email, city, msg } = form
     const text = encodeURIComponent(`Hi, Enquiry from website:\n\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nCity: ${city}\n\nMessage:\n${msg}`)
     toast('Opening WhatsApp...', 'success')
-    window.open(`https://wa.me/919442775306?text=${text}`, '_blank')
+    window.open(`https://wa.me/${import.meta.env.VITE_CONTACT_PHONE}?text=${text}`, '_blank')
     setForm({ name: '', phone: '', email: '', city: '', msg: '' })
     setTouched({})
     setErrors({})
@@ -100,8 +100,8 @@ export function Contact() {
 
   const infoItems = [
     { icon: MapPin, label: t.contact_address, val: t.contact_address_val },
-    { icon: Phone, label: t.contact_phone, val: '94427 75306' },
-    { icon: Mail, label: t.contact_email, val: 'info@jagannathcolormatch.in' },
+    { icon: Phone, label: t.contact_phone, val: `${import.meta.env.VITE_CONTACT_PHONE.slice(2, 7)} ${import.meta.env.VITE_CONTACT_PHONE.slice(7)}` },
+    { icon: Mail, label: t.contact_email, val: import.meta.env.VITE_CONTACT_EMAIL },
     { icon: Clock, label: t.contact_hours, val: t.contact_hours_val },
   ]
 
