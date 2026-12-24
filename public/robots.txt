@@ -1,0 +1,7 @@
+# robots.txt — Jagannath Colour Match Works
+# TODO: Replace jcmw.in with your actual domain before deploying
+
+User-agent: *
+Allow: /
+
+Sitemap: https://jcmw.in/sitemap.xml
